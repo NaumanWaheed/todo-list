@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+
+    background-color: #1a1a2e;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 50px;
+
+}
+
+/*  CONTAINER  */
+.container {
+    background-color: #16213e;
+    border-radius: 15px;
+    padding: 30px;
+    width: 500px; 
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.15);
+}
+
+h1 {
+    color: #00fff5;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.input-area{
+
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+
+}
+
+input {
+    flex: 1;
+    padding: 12px 15px;
+    border: 2px solid #0f3460;
+    border-radius: 8px;
+    background-color: #0f3460;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #00fff5;
+}
+
+input::placeholder {
+    color: #00fff5;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #e94560;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* ===== TASK LIST ===== */
+ul {
+    list-style: none;
+}
+
+/* ===== SINGLE TASK ===== */
+.task-item {
+    display: flex;
+    align-items: center;
+    background-color: #0f3460;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    gap: 10px;
+    transition: opacity 0.2s;
+}
+
+/* ===== TASK TEXT ===== */
+.task-text {
+    flex: 1;
+    color: white;
+    font-size: 16px;
+}
+
+/* ===== COMPLETED TASK ===== */
+.completed .task-text {
+    text-decoration: line-through;
+    color: #888;
+    opacity: 0.7;
+}
+
+/* ===== DELETE BUTTON ===== */
+.delete-btn {
+    background-color: transparent;
+    color: #e94560;
+    font-size: 18px;
+    padding: 5px 10px;
+    border: 1px solid #e94560;
+    border-radius: 5px;
+}
+
+.delete-btn:hover {
+    background-color: #e94560;
+    color: white;
+}
